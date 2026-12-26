@@ -1,0 +1,17 @@
+VIDEO WALKTHROUGH
+=================
+
+Paste the screen-recording link (voice explanation) on the line below.
+
+VIDEO_URL: <add the video link here before submitting>
+
+What the video should cover (2-4 minutes is enough):
+1. Sign in as maya@ajaia.dev and show the dashboard (My documents vs Shared with me).
+2. Create a document, rename it, use the formatting toolbar (bold, heading, bullet list).
+3. Import a .docx or .md file and show it becomes an editable document.
+4. Open Share, invite omar@ajaia.dev as an editor, then sign in as Omar in a second
+   browser window and show the document under "Shared with me" (and that Omar cannot
+   see Maya's other documents).
+5. Optional: comments, version history, Markdown export.
+
+(الحسابات: maya@ajaia.dev / demo1234 و omar@ajaia.dev / demo1234)

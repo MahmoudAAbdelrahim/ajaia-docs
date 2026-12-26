@@ -12,14 +12,14 @@
     "test": "vitest run"
   },
   "engines": {
-    "node": ">=20"
+    "node": "22.x"
   },
   "dependencies": {
     "express": "^4.22.3",
     "mammoth": "^1.13.1",
     "marked": "^14.1.4",
     "pg": "^8.23.1",
-    "sanitize-html": "^2.19.0"
+    "sanitize-html": "2.13.1"
   },
   "devDependencies": {
     "vitest": "^2.1.9"
